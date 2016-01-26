@@ -1,7 +1,7 @@
 Next meeting, Tue Feb 2 15-17h:
 * looking at vss 13.1-51 (Leonie)
 * everyone should finish his/her folio
-(validating everything we've done till now; only possible when Neel&Chris are here)
+* (validating everything we've done till now; only possible when Neel&Chris are here)
 
 Recruiting new angels:
 
