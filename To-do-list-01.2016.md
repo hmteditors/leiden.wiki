@@ -15,4 +15,4 @@ reading Homer OCT;
 reading main text MS;
 reading a few scholia
 
-3. Tue Feb 23 15-17h, install fest with Neel/Chris
+3. Tue Feb 23 15-17h, install fest with Neel&Chris
