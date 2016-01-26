@@ -5,7 +5,8 @@ Next meeting, Tue Feb 2 15-17h:
 
 Recruiting new angels:
 
-1. Tue Feb 9 10h (BA1) & 11h (BA2), pr-presentation: who's going to do it?
+1. Tue Feb 9 10h (BA1) & 11h (BA2), pr-presentation: 
+who's going to do it?; 
 there's a PP already, only have to add some pictures of us;
 max. 20 min. (questions incl.)
 
