@@ -1,7 +1,7 @@
 
 | folio       | verses         | Paleo  | Line-indexing | Hardcopy editing  | xml-editing  | Scholia: paleo  | Scholia: indexing  | Scholia: editing
-| ------------- |:-------------:| :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|-------------:|
-| 164r     | 1-25 | done [paleographyteam0.csv] | done| done| done [164rv.xml] |to do | * Main: done; Exterior: done; Interior: done; Interlinear: done; Intermarginal: done | M: done; Ext: done; Int: done; Intl: check; Intm: double-check |
+| ------------- |-------------| -------------|-------------|-------------|-------------|-------------|-------------|-------------|
+| 164r     | 1-25 | done [paleographyteam0.csv] | done| done| done [164rv.xml] |to do | Main: done; Exterior: done; Interior: done; Interlinear: done; Intermarginal: done | M: done; Ext: done; Int: done; Intl: check; Intm: double-check |
 | 164v      | 26-50 | done [paleographyteam0.csv] | done | done | done [164rv.xml] | to do |[M: done; Ext: done; Int: done; Intl: done; Intm: done]| M: done; Ext: done; Int: check; Intl: check; Intm: to do |
 | 165r | 51-75     | almost done | Almost done [paleographyteam1.csv]; Specify ligatures|done|done|almost done [165r.xml]; Add names editors|to do|to do| M: status unknown; Ext: Status unknown; Int: Status unknown; Intl: Status unknown; intm: status unknown |
 | 165v | 76-100| almost done [paleographyteam2.csv]; check lines26-29, 65-74; tidy up numbering |done|done|almost done [165v.xml]; add names editors|to do|M: done; Ext: done; Int: done; Intl: done; Intm: done|M: in progress, continue editing (tags!); Ext: done; Int: status unknown; Intl: status unknown; Intm: status unknown|
