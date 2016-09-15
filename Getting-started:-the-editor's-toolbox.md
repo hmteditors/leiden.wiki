@@ -1,4 +1,5 @@
 Bookmark these url's and make sure you have these opened when editing:
+
 * [the Leiden repository] (https://github.com/hmteditors/leiden)
 * [HMT-site for the VenA-photos] (http://www.homermultitext.org/)
 
@@ -26,3 +27,5 @@ And of course:
 * [TLG with proxy] (https://stephanus-tlg-uci-edu.ezproxy.leidenuniv.nl:2443/index.php)
 * [Logeion] (http://logeion.uchicago.edu/)
 
+Also, when insecure about the steps to take, you could consult:
+* [Editieproces (Dutch)] (https://github.com/hmteditors/leiden/blob/master/writing/HANDOUT%20Editieproces%20(versie%20september%202016).pdf)
