@@ -20,5 +20,8 @@ Recommended downloads:
 * [Palguide] (https://github.com/hmteditors/leiden/blob/master/writing/palguide.pdf)
 * [Dindorf] (https://github.com/hmteditors/leiden/blob/master/writing/Dindorfius1875b.pdf)
 
-
+And of course:
+* [TLG without proxy] (http://stephanus.tlg.uci.edu/index.php)
+* [TLG with proxy] (https://stephanus-tlg-uci-edu.ezproxy.leidenuniv.nl:2443/index.php)
+* [Logeion] (http://logeion.uchicago.edu/)
 
