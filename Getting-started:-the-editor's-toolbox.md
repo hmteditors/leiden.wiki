@@ -18,7 +18,7 @@ Recommended downloads:
 * [On Critical Signs] (https://github.com/hmteditors/leiden/blob/master/writing/BIRD%20Critical%20Signs.pdf)
 * [Greek Abbreviations] (https://github.com/hmteditors/leiden/blob/master/writing/Greek_abbreviations.pdf)
 * [Palguide] (https://github.com/hmteditors/leiden/blob/master/writing/palguide.pdf)
-* [Dindorf] (https://github.com/hmteditors/leiden/blob/master/writing/Dindorfius1875b.pdf)
+* [Dindorf--part 2] (https://github.com/hmteditors/leiden/blob/master/writing/Dindorfius1875b.pdf)
 
 And of course:
 * [TLG without proxy] (http://stephanus.tlg.uci.edu/index.php)
