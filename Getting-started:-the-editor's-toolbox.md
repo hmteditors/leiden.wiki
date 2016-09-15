@@ -28,4 +28,4 @@ And of course:
 * [Logeion] (http://logeion.uchicago.edu/)
 
 Also, when insecure about the steps to take, you could consult:
-* [Editieproces (Dutch)] (https://github.com/hmteditors/leiden/blob/master/writing/HANDOUT%20Editieproces%20(versie%20september%202016).pdf)
+* [Editieproces (Dutch)] (https://github.com/hmteditors/leiden/blob/master/writing/HANDOUT%20Editieproces%20(voor%20vm2016).pdf)
