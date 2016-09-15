@@ -14,7 +14,11 @@ Communication:
 * [Slack] (https://homermultitext.slack.com/messages/leiden/)
 * [Homer's Angels] (https://www.facebook.com/groups/755152554628111/)
 
-
+Recommended downloads:
+* [On Critical Signs] (https://github.com/hmteditors/leiden/blob/master/writing/BIRD%20Critical%20Signs.pdf)
+* [Greek Abbreviations] (https://github.com/hmteditors/leiden/blob/master/writing/Greek_abbreviations.pdf)
+* [Palguide] (https://github.com/hmteditors/leiden/blob/master/writing/palguide.pdf)
+* [Dindorf] (https://github.com/hmteditors/leiden/blob/master/writing/Dindorfius1875b.pdf)
 
 
 
