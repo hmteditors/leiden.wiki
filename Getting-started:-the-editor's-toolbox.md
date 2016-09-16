@@ -29,3 +29,6 @@ And of course:
 
 Also, when insecure about the steps to take, you could consult:
 * [Editieproces (Dutch)] (https://github.com/hmteditors/leiden/blob/master/writing/HANDOUT%20Editieproces%20(voor%20vm2016).pdf)
+
+In case you have to (re)install the vm, check the technical documentation:
+* [technical documentation vm 2016] (http://homermultitext.github.io/hmt-docs/vm/)
