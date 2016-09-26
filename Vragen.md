@@ -1,1 +1,0 @@
-1) What to do with missing lines? 
