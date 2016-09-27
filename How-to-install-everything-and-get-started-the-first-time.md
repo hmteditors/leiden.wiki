@@ -22,6 +22,8 @@
 - **Optional**: enter `git status` (no files ought to show up now)
 - Enter `git pull` (everything ought to be up to date)
 - **Optional**: enter `git status` (no files ought to show up now)
+- Enter `git config --global user.name "INSERT YOUR NAME HERE"`
+- Enter `git config --global user.email "INSERT THE EMAIL YOU USE FOR GITHUB"`
 
 - Start up any text editor (e.g. notepad, gedit, KWrite, emacs, etc.), either outside or inside your virtual machine
 - **Important**: *a word processor (e.g. Microsoft Word, Open Office, LibreOffice Writer, etc.) is* **not** *a text editor. Do* **never** *use such files (.doc, .docx, .odt, etc.) for anything when contributing to the Homer Multitext Project.*
