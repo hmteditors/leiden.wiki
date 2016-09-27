@@ -1,6 +1,6 @@
 - Go to https://github.com/hmteditors/leiden and sign in
-- Either click on “Issues” (right next to “code” and below “leiden”) and the click “new issue”, or go directly to https://github.com/hmteditors/leiden/issues/new
-- Give it an appropiate title
+- Either click on “Issues” (right next to “code” and below “leiden”) and then click on “new issue”, or go directly to https://github.com/hmteditors/leiden/issues/new
+- Give it an appropriate title
 - Describe the problem you have (be concise and precise)
 - Include links and cite images to show what you are reporting about
-- Click “Submit new issue”
+- Click on “Submit new issue”
