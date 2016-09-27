@@ -1,0 +1,15 @@
+- Start vagrant up
+- Open the terminal in your virtual machine
+- Enter `cd Desktop/vagrant/leiden`
+- **NB**: if you can not find it, type `ls` (list) to see what is inside the current folder, and then `cd X` (change directory) with X the folder you would like to enter, or `cd ..` to go back to the lower (previous) directory
+- Enter `git pull`
+- Do some work, do not forget to save it frequently, and if it is a xml-file, to relax-validate it from time to time
+- When you think you are finished, or the session ends, save again
+- Enter `git pull`
+- **NB**: entering `git status` is always optional, but often helpful
+- Enter `git add *`
+- Enter `git commit -m "message"`
+- Enter `git push`; enter your github account and password when prompted
+- Enter `git pull` (everything ought to be up to date)
+- Close down everything in your virtual machine
+- Type `vagrant halt` in the terminal (bash) outside your virtual machine
