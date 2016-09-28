@@ -8,10 +8,10 @@
 - **Optional**: download and install a decent web browser (e.g. Firefox, Opera, etc.)
 - Download and install a decent terminal (bash)
 - Download and install git (https://git-scm.com/)
-- **Optional**: download and install the XML Copy Editor
+- **Optional**: download and install the XML Copy Editor (http://xml-copy-editor.sourceforge.net/)
 - Download and install vagrant (https://www.vagrantup.com/)
 - Download and install VirtualBox (https://www.virtualbox.org/)
-- Clone, install, and build the HMT virtual machine: `git clone https://github.com/homermultitext/editors-vm.git`
+- Clone, install, and build the HMT virtual machine: (https://github.com/homermultitext/editors-vm.git)
 
 - Start vagrant up
 - Add a Greek keyboard in your virtual machine
