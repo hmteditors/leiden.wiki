@@ -1,3 +1,5 @@
+**See also**: http://homermultitext.github.io/hmt-docs/vm/
+
 - Make sure you are connected to the Internet
 - If you have not yet done so already, bookmark https://github.com/hmteditors/leiden
 - Register at github.com
@@ -5,11 +7,11 @@
 
 - **Optional**: download and install a decent web browser (e.g. Firefox, Opera, etc.)
 - Download and install a decent terminal (bash)
-- Download and install git
+- Download and install git (https://git-scm.com/)
 - **Optional**: download and install the XML Copy Editor
-- Download and install vagrant
-- Download and install vm-box
-- Clone, install, and build the HMT virtual machine
+- Download and install vagrant (https://www.vagrantup.com/)
+- Download and install VirtualBox (https://www.virtualbox.org/)
+- Clone, install, and build the HMT virtual machine: `git clone https://github.com/homermultitext/editors-vm.git`
 
 - Start vagrant up
 - Add a Greek keyboard in your virtual machine
