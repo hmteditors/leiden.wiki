@@ -1,0 +1,1 @@
+Everything about running the validator and the dse [total validation](http://homermultitext.github.io/hmt-docs/totaled/validation/).
